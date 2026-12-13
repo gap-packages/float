@@ -112,8 +112,6 @@ AutoDoc := rec(
         Version := ~.Version,
         Date := ~.Date,
     ),
-    MainPage := false,
-    TitlePage := false,
 ),
 
 ));

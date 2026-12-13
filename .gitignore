@@ -45,3 +45,4 @@ doc/*.toc
 doc/manual.*
 doc/*.txt
 doc/*.html
+doc/_*.xml

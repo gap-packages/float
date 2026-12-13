@@ -25,12 +25,12 @@ LOCALBIN=bin/@GAPARCH@
 Changelog:
 	gitlog-to-changelog > $@
 
-doc: doc/float.xml gap/*.gd
+doc: doc/chapters.xml gap/*.gd
 	@GAP@ -A makedoc.g
 
 checkblocks:
 	grep '<#GAPDoc' PackageInfo.g lib/*d | awk -F'"' '{print $$2}' | sort > @@-blocks
-	grep '<#Include' doc/float.xml | awk -F'"' '{print $$2}' | sort > @@-in
+	grep '<#Include' doc/chapters.xml | awk -F'"' '{print $$2}' | sort > @@-in
 	comm -3 @@-blocks @@-in
 	@rm @@-blocks @@-in
 

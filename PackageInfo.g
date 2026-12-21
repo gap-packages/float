@@ -4,7 +4,7 @@
 ##
 SetPackageInfo( rec(
 PackageName := "float",
-Subtitle := "Integration of mpfr, mpfi, mpc, fplll and cxsc in GAP",
+Subtitle := "Integration of MPFR, MPFI, MPC, fplll and C-XSC in GAP",
 Version := "1.0.10",
 Date := "27/05/2026", # dd/mm/yyyy format
 License := "GPL-2.0-or-later",

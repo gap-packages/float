@@ -62,7 +62,7 @@ BindGlobal("PSLQ", function(arg)
     # Process arguments and set up a few constants
     
     if Length(arg) < 2 or Length(arg) > 4 or not ForAll(arg[1], IsFloat) then
-        Error("Usage: pslq(x, epsilon [, gamma] )  default gamme is 2/sqrt(3)");
+        Error("Usage: PSLQ(x, epsilon[, gamma]); default gamma is 2/sqrt(3)");
     fi;
     
     x := arg[1];
@@ -256,7 +256,7 @@ BindGlobal("PSLQ_MP", function(arg)
     end;
     
     if Length(arg) < 2 or Length(arg) > 4 or not ForAll(arg[1],IsFloat) then
-        Error("Usage: pslqMP( x, epsilon[, gamma[, beta]])");
+        Error("Usage: PSLQ_MP(x, epsilon[, gamma[, beta]])");
     fi;
     x := arg[1];
     eps := arg[2];

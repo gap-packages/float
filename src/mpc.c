@@ -665,7 +665,7 @@ static Obj ROOTPOLY_MPC (Obj self, Obj coeffs, Obj precision)
   for (i = 0; i < degree; i++)
     mpc_init2(zero[i],prec);
 
-  /* !!! first call routine on low-precision IEEE numbers; if got n roots, refine them using accelerated Newton's method (x - ff'/(f'f' - ff")), or (x-jf/f' with j such that f(new pt) in minimal. if fails, call the high-precision method */
+  /* !!! first call routine on low-precision IEEE numbers; if got n roots, refine them using accelerated Newton's method (x - ff'/(f'f' - ff")), or (x-jf/f' with j such that f(new pt) is minimal. if fails, call the high-precision method */
 
   numroots = cpoly_MPC (degree, op, zero, (int)prec);
 

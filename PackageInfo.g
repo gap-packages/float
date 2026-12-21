@@ -51,7 +51,7 @@ ArchiveFormats := ".tar.gz",
 
 AbstractHTML := "The <span class=\"pkgname\">float</span> package allows \
                     GAP to manipulate floating-point numbers with arbitrary \
-                    precision. It is based on MPFR, MPFI, MPC, CXSC, FPLLL",
+                    precision. It is based on MPFR, MPFI, MPC, C-XSC and fplll.",
 PackageWWWHome := "https://gap-packages.github.io/float/",
 
 PackageDoc := rec(

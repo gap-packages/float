@@ -11,8 +11,9 @@ AutoDoc(rec(
   This document describes the package <Package>float</Package>, which
   implements arbitrary-precision floating-point numbers in &GAP;.
   <P/>
-  For comments or questions on <Package>float</Package>, please contact
-  the author.
+  Please send comments, questions and bug reports on
+  <Package>float</Package> to its
+  <URL Text="issue tracker">https://github.com/gap-packages/float/issues</URL>.
   <P/>
   The package homepage is <URL>https://gap-packages.github.io/float/</URL>.
 """,

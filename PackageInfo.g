@@ -15,14 +15,23 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "laurent.bartholdi@gmail.com",
-    WWWHome       := "https://www.math.uni-sb.de/ag/bartholdi/",
+    WWWHome       := "https://bartholdi.pages.math.cnrs.fr/",
     PostalAddress := Concatenation( [
-                       "FR Mathematik\n",
-                       "D-68041 Saarbrücken\n",
-                       "Germany" ] ),
-    Place         := "Saarbrücken",
-    Institution   := "Universität des Saarlandes"
-  )
+                       "Institut Camille Jordan\n",
+                       "Bâtiment Braconnier\n",
+                       "21 avenue Claude Bernard\n",
+                       "69100 Villeurbanne\n",
+                       "France" ] ),
+    Place         := "Villeurbanne",
+    Institution   := "CNRS, Université Claude Bernard Lyon 1"
+  ),
+  rec(
+    LastName      := "GAP Team",
+    FirstNames    := "The",
+    IsAuthor      := false,
+    IsMaintainer  := true,
+    Email         := "support@gap-system.org",
+  ),
 ],
 
 Status := "deposited",

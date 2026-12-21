@@ -31,7 +31,7 @@ BindGlobal("defaultgamma@", 2.0/Sqrt(3.0));
 ##
 ## <ManSection>
 ##   <Func Name="PSLQ" Arg="x, epsilon[, gamma]"/>
-##   <Func Name="PSLQ_MP" Arg="x, epsilon[, gamma [,beta]]"/>
+##   <Func Name="PSLQ_MP" Arg="x, epsilon[, gamma[, beta]]"/>
 ##   <Returns>An integer vector <M>v</M> with <M>|x\cdot v|&lt;\epsilon</M>.</Returns>
 ##   <Description>
 ##     The PSLQ algorithm by Bailey and Broadhurst (see <Cite Key="MR1836930"/>)

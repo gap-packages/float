@@ -7,11 +7,11 @@
   <Author>Laurent Bartholdi
           <Email><Alt Only="HTML">laurent.bartholdi@gmail.com</Alt>
 		 <Alt Not="HTML">laurent.bartholdi@gmail.com</Alt></Email> 
-	  <Homepage>https://www.math.uni-sb.de/ag/bartholdi/</Homepage>
+	  <Homepage>https://bartholdi.pages.math.cnrs.fr/</Homepage>
   </Author>
   <Date>&Date;</Date>
   <Address>
-  FR Mathematik<Br/>D-66041 Saarbrücken<Br/>Germany
+  Institut Camille Jordan<Br/>Bâtiment Braconnier<Br/>21 avenue Claude Bernard<Br/>69100 Villeurbanne<Br/>France
   </Address>
   <Abstract>
     This document describes the package <Package>Float</Package>, which

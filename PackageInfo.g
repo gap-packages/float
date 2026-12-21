@@ -65,7 +65,7 @@ PackageDoc := rec(
 
 Dependencies := rec(
   GAP := ">=4.12.0",
-  NeededOtherPackages := [["GAPDoc",">=1.0"]],
+  NeededOtherPackages := [],
   SuggestedOtherPackages := [],
   NeededSystemPackages := rec(
     Ubuntu   := [["libmpc-dev"], ["libmpfi-dev"], ["libmpfr-dev"]],

@@ -5,19 +5,19 @@
 #Y  Copyright (C) 2014 Steve Linton & Laurent Bartholdi
 ##
 ##  This file implements the PSLQ and multi-pair PSLQ algorithms as described
-##  in "Parallel Integer Relation Detection: Techniques and Applications
-##  David H. Bailey and David J. Broadhurst" Math.Comput. 70 (2001) 1719-1736
+##  in "Parallel Integer Relation Detection: Techniques and Applications"
+##  by David H. Bailey and David J. Broadhurst, Math. Comput. 70 (2001) 1719-1736
 ##
 ##  Both implementations follow the paper quite closely. The main input
-##  is a vector of floats in some appropriate extended precision representation
+##  is a vector of floats in some appropriate extended precision representation.
 ##  There is currently no detection of whether the representation is extended
-##  enough, although the algorithm will probably not terminate if it is not
-##  when this class is set to level 2 or higher it prints a few numbers
-##  indicating progress at each iteration
+##  enough, although the algorithm will probably not terminate if it is not.
+##  When InfoFloat is set to level 2 or higher, it prints a few numbers
+##  indicating progress at each iteration.
 
 # TODO: implement the multi-level version
 # TODO: parallelise the multi-pair version.
-# TODO: detect when there is insufficient precisiona and fail cleanly.
+# TODO: detect when there is insufficient precision and fail cleanly.
 
 BindGlobal("defaultgamma@", 2.0/Sqrt(3.0));
 

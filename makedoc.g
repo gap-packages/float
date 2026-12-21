@@ -3,7 +3,27 @@ if fail = LoadPackage("AutoDoc", ">= 2022.07.10") then
 fi;
 AutoDoc(rec(
     scaffold := rec(
-        TitlePage := false,
+        # Subtitle, author and date come from PackageInfo.g.
+        TitlePage := rec(
+            Title := "Floating-point numbers",
+            Version := "Version &Version;",
+            Abstract := """
+  This document describes the package <Package>Float</Package>, which
+  implements in &GAP; arbitrary-precision floating-point numbers.
+  <P/>
+  For comments or questions on <Package>Float</Package> please contact
+  the author.
+  <P/>
+  The package homepage is <URL>https://gap-packages.github.io/float/</URL>.
+""",
+            Copyright := "&copyright; 2011-2021 by Laurent Bartholdi",
+            Acknowledgements := """
+  Part of this work was supported by the
+  "Swiss National Science Foundation (SNSF)", the
+  "German Research Foundation (DFG)", and the Courant Research Centre
+  "Higher Order Structures" of the University of Göttingen.
+""",
+        ),
         includes := [ "chapters.xml" ],
         bib := "floatbib.xml",
     ),

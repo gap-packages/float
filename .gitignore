@@ -46,3 +46,4 @@ doc/manual.*
 doc/*.txt
 doc/*.html
 doc/_*.xml
+doc/title.xml

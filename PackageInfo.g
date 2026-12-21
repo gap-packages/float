@@ -119,7 +119,6 @@ Keywords := ["floating-point"],
 AutoDoc := rec(
     entities := rec(
         Version := ~.Version,
-        Date := ~.Date,
     ),
 ),
 

@@ -3,24 +3,24 @@
 
 # The Float package
 
-This is the README file for the GAP package "Float"
+This is the README file for the GAP package "Float".
 
 This package implements floating-point numbers, with arbitrary precision,
-based on the C libraries MPFR, MPFI, MPC, FPLLL and CXSC.
+based on the C libraries MPFR, MPFI, MPC, fplll and C-XSC.
 
 The package is distributed in source form, and does not require anything
-else than a running GAP 4.7 or later. For updates, check the package
+other than a running GAP 4.12 or later. For updates, check the package
 website at <https://github.com/gap-packages/float/>.
   
 ## Installation
 
-To use the package, your must first compile it; this is done by invoking
+To use the package, you must first compile it; this is done by invoking
 `./configure` and then `make` in the main directory (where this file is).
 `./configure` may be invoked with argument `--with-gaproot=<location>` to
 specify the location where GAP is installed. The default is `../..`.
 
-This package requires external libraries, at least one of mpfr, mpfi, mpc, fplll or
-cxsc. If they were installed at standard locations, they will automatically be
+This package requires external libraries, at least one of MPFR, MPFI, MPC, fplll or
+C-XSC. If they were installed at standard locations, they will automatically be
 found; otherwise, their location can be specified with these `./configure` switches:
 - `--with-mpfr=<location>`
 - `--with-mpfi=<location>`
@@ -29,7 +29,7 @@ found; otherwise, their location can be specified with these `./configure` switc
 - `--with-cxsc=<location>`
 
 The include and library directories of the named library are then assumed to
-be `<location>/include` resp. `<location>/lib` Alternatively, the include and
+be `<location>/include` resp. `<location>/lib`. Alternatively, the include and
 library directories can be specified with `--with-mpfr-include=<location>` and
 `--with-mpfr-lib=<location>`, etc.
 
@@ -38,7 +38,7 @@ installing them. For instance, on Ubuntu the command
 
     apt-get install libmpfr-dev libmpfi-dev libmpc-dev libfplll-dev
 
-and on a mac with Homebrew the command
+and on a Mac with Homebrew the command
 
     brew install mpfr mpfi libmpc fplll
 
@@ -51,11 +51,11 @@ Once the package has been compiled, it may be used within GAP by typing
     LoadPackage("Float");
 
 The "Float" package banner should appear on the screen.
-New floating-point handlers may be then set by typing
+New floating-point handlers may then be set by typing
 
     SetFloats(MPFR,1000);
 
-to have 1000-bits floating-point numbers. For details on how to use the Float
+to have 1000-bit floating-point numbers. For details on how to use the Float
 package, please consult the documentation. It is in the `doc` subdirectory,
 see `manual.pdf`.
 

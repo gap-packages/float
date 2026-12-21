@@ -826,7 +826,7 @@ static Obj EVALPOLY_CXSC(Obj self, Obj gapcoeffs, Obj gapt)
   { #name, 2, arg, (ObjFunc) name, "src/cxsc_float.c:" #name }
 
 #define Inc2_CXSC_X(name,argf)			\
-  Inc2_CXSC_arg(name##_RP,argf ",csxc::rp"),	\
+  Inc2_CXSC_arg(name##_RP,argf ",cxsc::rp"),	\
     Inc2_CXSC_arg(name##_CP,argf ",cxsc::cp"),	\
     Inc2_CXSC_arg(name##_RI,argf ",cxsc::ri"),	\
     Inc2_CXSC_arg(name##_CI,argf ",cxsc::ci")
@@ -1412,13 +1412,13 @@ static StructGVarFunc GVarFuncs [] = {
   Inc2_CXSC_arg(BLOW_CXSC_RI,"cxsc::ri,cxsc::rp"),
   Inc2_CXSC_arg(BLOW_CXSC_CI,"cxsc::ci,cxsc::rp"),
   Inc2_CXSC_arg(DISJOINT_CXSC_RI_RI,"cxsc::ri,cxsc::ri"),
-  Inc2_CXSC_arg(DISJOINT_CXSC_CI_CI,"ccxsc::ri,ccxsc::ri"),
+  Inc2_CXSC_arg(DISJOINT_CXSC_CI_CI,"cxsc::ci,cxsc::ci"),
   Inc2_CXSC_arg(IN_CXSC_RP_RI,"cxsc::rp,cxsc::ri"),
   Inc2_CXSC_arg(IN_CXSC_RI_RI,"cxsc::ri,cxsc::ri"),
-  Inc2_CXSC_arg(IN_CXSC_RP_CI,"cxsc::rp,ccxsc::ci"),
-  Inc2_CXSC_arg(IN_CXSC_CP_CI,"cxsc::cp,ccxsc::ci"),
-  Inc2_CXSC_arg(IN_CXSC_RI_CI,"ccxsc::ri,ccxsc::ci"),
-  Inc2_CXSC_arg(IN_CXSC_CI_CI,"ccxsc::ci,ccxsc::ci"),
+  Inc2_CXSC_arg(IN_CXSC_RP_CI,"cxsc::rp,cxsc::ci"),
+  Inc2_CXSC_arg(IN_CXSC_CP_CI,"cxsc::cp,cxsc::ci"),
+  Inc2_CXSC_arg(IN_CXSC_RI_CI,"cxsc::ri,cxsc::ci"),
+  Inc2_CXSC_arg(IN_CXSC_CI_CI,"cxsc::ci,cxsc::ci"),
   Inc2_CXSC_arg(ROOTPOLY_CXSC,"cxsc::c*[],bool"),
   Inc2_CXSC_arg(EVALPOLY_CXSC,"cxsc::rp[],cxsc::rp"),
   { "STRING_CXSC", 3, "cxsc:**,int,int", (ObjFunc) STRING_CXSC, "src/cxsc_float.c:STRING_CXSC" },
@@ -1462,5 +1462,5 @@ int InitCXSCLibrary (void)
 
 /****************************************************************************
 **
-*E  cxsc.c. . . . . . . . . . . . . . . . . . . . . . . . . . . . . ends here
+*E  cxsc.C. . . . . . . . . . . . . . . . . . . . . . . . . . . . . ends here
 */

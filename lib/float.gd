@@ -74,7 +74,7 @@ fi;
 ##   <Filt Name="IsMPCFloat"/>
 ##   <Var Name="TYPE_MPC"/>
 ##   <Description>
-##     The category of intervals of floating-point numbers.
+##     The category of complex floating-point numbers.
 ##
 ##     <P/> Note that they are treated as commutative and scalar, but are
 ##     not necessarily associative.

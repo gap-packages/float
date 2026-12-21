@@ -246,7 +246,7 @@ static bool vrshft(const int l3, int deg, xcomplex *P, xcomplex *p, xcomplex *H,
 	goto _20;
       }
          
-      // Exit if polynomial value increase significantly
+      // Exit if polynomial value increases significantly
       if(mp * 0.1 > omp) return conv;
     }
     
@@ -299,7 +299,7 @@ static bool fxshft(const int l2, int deg, xcomplex *P, xcomplex *p, xcomplex *H,
       if(!(bol || !test || j == l2)){
          if(xabs(t - old_T) < 0.5 * xabs(*zero)) {
             if(pasd) {
-               // The weak convergence test has been passwed twice, start the third stage
+               // The weak convergence test has been passed twice, start the third stage
                // Iteration, after saving the current H polynomial and shift
                for(int i = 0; i < deg; i++) 
                   tmp[i] = H[i]; 
@@ -389,7 +389,7 @@ int cpoly(int degree, const xcomplex *poly, xcomplex *Roots, int prec)
   
     // Inner loop to select a shift
     for(int cnt2 = 1; cnt2 <= 9; cnt2++) {
-      // Shift is chosen with modulus bnd and amplitude rotated by 94 degree from the previous shif
+      // Shift is chosen with modulus bnd and amplitude rotated by 94 degrees from the previous shift
       PhiRand = PhiDiff * PhiRand;
       s = bnd * PhiRand;
 

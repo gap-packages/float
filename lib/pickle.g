@@ -1,6 +1,6 @@
 # picklers
 
-InstallMethod( IO_Pickle, "for a IEEE754 float", [ IsFile, IsIEEE754FloatRep ],
+InstallMethod( IO_Pickle, "for an IEEE754 float", [ IsFile, IsIEEE754FloatRep ],
   function( f, v )
     if IO_Write(f,"I3EF")=fail or IO_Pickle(f,ExtRepOfObj(v))<>IO_OK then
         return IO_Error;
@@ -17,7 +17,7 @@ IO_Unpicklers.I3EF :=
 end;
   
 if IsBound(MPFR_INT) then
-InstallMethod( IO_Pickle, "for a MPFR float", [ IsFile, IsMPFRFloat ],
+InstallMethod( IO_Pickle, "for an MPFR float", [ IsFile, IsMPFRFloat ],
   function( f, v )
     if IO_Write(f,"MPFR")=fail or IO_Pickle(f,ExtRepOfObj(v))<>IO_OK then
         return IO_Error;
@@ -35,7 +35,7 @@ end;
 fi;
 
 if IsBound(MPFI_INT) then
-InstallMethod( IO_Pickle, "for a MPFI float", [ IsFile, IsMPFIFloat ],
+InstallMethod( IO_Pickle, "for an MPFI float", [ IsFile, IsMPFIFloat ],
   function( f, v )
     if IO_Write(f,"MPFI")=fail or IO_Pickle(f,ExtRepOfObj(v))<>IO_OK then
         return IO_Error;
@@ -52,7 +52,7 @@ end;
 fi;
 
 if IsBound(MPC_INT) then
-InstallMethod( IO_Pickle, "for a MPC float", [ IsFile, IsMPCFloat ],
+InstallMethod( IO_Pickle, "for an MPC float", [ IsFile, IsMPCFloat ],
   function( f, v )
     if IO_Write(f,"MPCX")=fail or IO_Pickle(f,ExtRepOfObj(v))<>IO_OK then
         return IO_Error;

@@ -13,7 +13,9 @@ tst_DATA = \
 		arithmetic.tst \
 		polynomials.tst \
 		fplll.tst \
-		mpfi.tst
+		mpc.tst \
+		mpfi.tst \
+		pickle.tst
 
 EXTRA_DIST = \
 	$(tst_DATA)

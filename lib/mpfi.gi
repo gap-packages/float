@@ -200,10 +200,10 @@ InstallMethod(IN, [IsMPFIFloat, IsMPFIFloat], SUM_FLAGS, ISINSIDE_MPFI);
 InstallMethod(IN, [IsMPFRFloat, IsMPFIFloat], SUM_FLAGS, ISINSIDE_MPFRMPFI);
 InstallMethod(Intersection2, [IsMPFIFloat, IsMPFIFloat], INTERSECT_MPFI);
 InstallMethod(Union2, [IsMPFIFloat, IsMPFIFloat], UNION_MPFI);
-InstallMethod(IncreaseInterval, [IsMPFIFloat, IsMPFRFloat], BLOWUP_MPFI);
+InstallMethod(IncreaseInterval, [IsMPFIFloat, IsMPFRFloat], INCREASE_MPFI);
 InstallMethod(IncreaseInterval, [IsMPFIFloat, IsMPFIFloat],
         function(x,y) return INCREASE_MPFI(x,Sup(y)); end);
-InstallMethod(BlowupInterval, [IsMPFIFloat, IsMPFIFloat], BLOWUP_MPFI);
+InstallMethod(BlowupInterval, [IsMPFIFloat, IsMPFRFloat], BLOWUP_MPFI);
 InstallMethod(BlowupInterval, [IsMPFIFloat, IsMPFIFloat],
         function(x,y) return BLOWUP_MPFI(x,Sup(y)); end);
   

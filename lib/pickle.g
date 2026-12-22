@@ -60,7 +60,7 @@ InstallMethod( IO_Pickle, "for an MPC float", [ IsFile, IsMPCFloat ],
     return IO_OK;
 end);
 
-IO_Unpicklers.MPC := function( f )
+IO_Unpicklers.MPCX := function( f )
     local r;
     r := IO_Unpickle(f);
     if not IsList(r) then return IO_Error; fi;

@@ -12,7 +12,9 @@ tst_DATA = \
 	testall.g \
 		arithmetic.tst \
 		polynomials.tst \
-		fplll.tst
+		fplll.tst \
+		mpc.tst \
+		pickle.tst
 
 EXTRA_DIST = \
 	$(tst_DATA)

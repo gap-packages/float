@@ -174,33 +174,35 @@ static Obj EXTREPOFOBJ_MPC(Obj self, Obj f)
   SET_LEN_PLIST(l,4);
   Obj g = NEW_MPFR(prec);
 
-  if (mpc_zero_p(GET_MPC(f))) {
-    SET_ELM_PLIST(l,1, INTOBJ_INT(0));
-    SET_ELM_PLIST(l,2, INTOBJ_INT(0));
-    return l;
-  }
-  if (!mpc_number_p(GET_MPC(f))) {
-    SET_ELM_PLIST(l,1, INTOBJ_INT(0));
-    if (mpc_nan_p(MPC_OBJ(f)))
-      SET_ELM_PLIST(l,2, INTOBJ_INT(4));
-    else if (mpc_inf_p(MPC_OBJ(f)))
-      SET_ELM_PLIST(l,2, INTOBJ_INT(2));
-    return l;
-  }
-
   mpz_t z;
   mpz_init2 (z, prec);
 
+  /* encode each part as for MPFR: a special value (0, inf, nan) has
+     mantissa 0 and a code as exponent, see OBJBYEXTREP_MPC */
   for (i = 0; i < 2; i++) {
+    Obj ig;
+    mp_exp_t e;
+
     if (i == 0)
       mpfr_set (MPFR_OBJ(g), GET_MPC(f)->re, GMP_RNDN);
     else
       mpfr_set (MPFR_OBJ(g), GET_MPC(f)->im, GMP_RNDN);
 
-    mp_exp_t e = mpfr_get_exp(MPFR_OBJ(g));
-    mpfr_set_exp(MPFR_OBJ(g), prec);
-    mpfr_get_z (z, MPFR_OBJ(g), GMP_RNDZ);
-    Obj ig = INT_mpz(z);
+    if (mpfr_zero_p(MPFR_OBJ(g))) {
+      ig = INTOBJ_INT(0);
+      e = mpfr_signbit(MPFR_OBJ(g)) != 0;
+    } else if (mpfr_inf_p(MPFR_OBJ(g))) {
+      ig = INTOBJ_INT(0);
+      e = 2 + (mpfr_sgn(MPFR_OBJ(g)) < 0);
+    } else if (mpfr_nan_p(MPFR_OBJ(g))) {
+      ig = INTOBJ_INT(0);
+      e = 4;
+    } else {
+      e = mpfr_get_exp(MPFR_OBJ(g));
+      mpfr_set_exp(MPFR_OBJ(g), prec);
+      mpfr_get_z (z, MPFR_OBJ(g), GMP_RNDZ);
+      ig = INT_mpz(z);
+    }
 
     SET_ELM_PLIST(l,2*i+1, ig);
     SET_ELM_PLIST(l,2*i+2, ObjInt_Int(e));

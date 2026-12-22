@@ -31,6 +31,7 @@ if IsBound(MPC_INT) then
 
     field := MPC_PSEUDOFIELD;
     success := success and Test(Filename(dirs,"polynomials.tst"));
+    success := success and Test(Filename(dirs,"mpc.tst"));
 else
     Print("#I  WARNING: skipping tests for MPC\n");
 fi;
@@ -51,6 +52,13 @@ if IsBound(@FPLLL) then
     success := success and Test(Filename(dirs,"fplll.tst"));
 else
     Print("#I  WARNING: skipping tests for FPLLL\n");
+fi;
+
+if LoadPackage("io") = true then
+    Print("#I  testing pickling...\n");
+    success := success and Test(Filename(dirs,"pickle.tst"));
+else
+    Print("#I  WARNING: skipping pickling tests, IO package not available\n");
 fi;
 
 # Report test results

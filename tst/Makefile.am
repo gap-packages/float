@@ -14,6 +14,7 @@ tst_DATA = \
 		polynomials.tst \
 		fplll.tst \
 		mpc.tst \
+		mpfi.tst \
 		pickle.tst
 
 EXTRA_DIST = \

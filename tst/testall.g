@@ -20,6 +20,7 @@ if IsBound(MPFI_INT) then
     Print("#I  testing MPFI...\n");
     SetFloats(MPFI);
     success := success and Test(Filename(dirs,"arithmetic.tst"));
+    success := success and Test(Filename(dirs,"mpfi.tst"));
 else
     Print("#I  WARNING: skipping tests for MPFI\n");
 fi;

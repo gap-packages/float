@@ -23,7 +23,7 @@ License along with this program, in the file COPYING.  If not, see
 The extended floating-point capabilities of &GAP; are installed by loading the package
 via <C>LoadPackage("float");</C> and selecting new floating-point handlers via
 <C>SetFloats(MPFR)</C>, <C>SetFloats(MPFI)</C>, <C>SetFloats(MPC)</C> or <C>SetFloats(CXSC)</C>,
-depending on whether high-precision real, interval or complex arithmetic are desired, or
+depending on whether high-precision real, interval or complex arithmetic is desired, or
 whether a fast package containing all four real/complex element/interval arithmetic is desired:
 <Example><![CDATA[
 gap> LoadPackage("float");

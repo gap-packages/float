@@ -1,5 +1,15 @@
 This file describes changes in the float package.
 
+## 1.0.11 (2026-12-23)
+
+- Fix unpickling of MPC floats, and `ExtRepOfObj` for MPC floats with a zero
+  real or imaginary part (#112)
+- Fix `IncreaseInterval` and `BlowupInterval` for an MPFI interval and an MPFR
+  float (#113)
+- Drop the unneeded dependency on GAPDoc
+- Update Laurent Bartholdi's contact data and add the GAP Team as
+  co-maintainer (#108)
+
 ## 1.0.10 (2026-05-27)
 
 - Declare the needed system packages (MPC, MPFI, MPFR) in `PackageInfo.g`
